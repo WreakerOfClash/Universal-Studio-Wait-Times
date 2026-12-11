@@ -1,0 +1,34 @@
+name: Collect wait times
+
+on:
+  schedule:
+    - cron: "*/10 12-23,0-4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-waits
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Collect a snapshot
+        run: python collect_waits.py --parks 65 64 334 --csv-dir data
+      - name: Commit new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "no new data"; exit 0; fi
+          git commit -m "Wait times $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
