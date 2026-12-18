@@ -1,0 +1,61 @@
+fetched_at_utc,fetched_at_local,park_id,park_name,land_name,ride_id,ride_name,is_open,posted_wait,raw_wait,status,last_updated_utc
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,DreamWorks Land,13605,Trolls Trollercoaster,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,Hollywood,5990,E.T. Adventure,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,Illumination's Minion Land,5984,Despicable Me Minion Mayhem™,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,Illumination's Minion Land,12107,Illumination's Villain-Con Minion Blast,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,New York,6018,Race Through New York Starring Jimmy Fallon,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,New York,6000,Revenge of the Mummy,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,New York,13110,Revenge of the Mummy™ Single Rider,1,0,0,open,2026-12-18T05:16:38Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,Production Central,6006,TRANSFORMERS™: The Ride-3D,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,6014,Harry Potter and the Escape from Gringotts™,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,15416,Harry Potter and the Escape from Gringotts™ Single Rider,1,,0,stale,2026-12-17T00:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,6016,Hogwarts Express™ - King's Cross Station,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,13849,Hogwarts™ Express - First Train,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,13850,Hogwarts™ Express - Last Train,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,The Wizarding World of Harry Potter - Diagon Alley,13100,Ollivanders™ Experience in Diagon Alley™,1,5,5,open,2026-12-18T05:26:29Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,World Expo,5995,Kang & Kodos' Twirl 'n' Hurl,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,World Expo,5996,MEN IN BLACK™ Alien Attack!,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,World Expo,14517,MEN IN BLACK™ Alien Attack!™ Single Rider,1,0,0,open,2026-12-18T05:21:37Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,65,Universal Studios Florida,World Expo,6005,The Simpsons Ride™,0,,0,closed,2026-12-18T06:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Jurassic Park,5994,Jurassic Park River Adventure,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Jurassic Park,8721,Jurassic World VelociCoaster,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Jurassic Park,5999,Pteranodon Flyers,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Jurassic Park,6017,Skull Island: Reign of Kong,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Marvel Super Hero Island,5988,Doctor Doom's Fearfall®,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Marvel Super Hero Island,16645,Doctor Doom's Fearfall® Single Rider,1,,0,stale,2026-12-17T00:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Marvel Super Hero Island,6003,Storm Force Accelatron®,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Marvel Super Hero Island,5985,The Amazing Adventures of Spider-Man®,1,15,15,open,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Marvel Super Hero Island,6004,The Incredible Hulk Coaster®,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Marvel Super Hero Island,15384,The Incredible Hulk Coaster® Single Rider,1,,0,stale,2026-12-18T04:26:22Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Seuss Landing,5986,Caro-Seuss-el™,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Seuss Landing,5997,"One Fish, Two Fish, Red Fish, Blue Fish™",0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Seuss Landing,5987,The Cat in The Hat™,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Seuss Landing,6001,The High in the Sky Seuss Trolley Train Ride!™,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,5991,Flight of the Hippogriff™,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,6682,Hagrid's Magical Creatures Motorbike Adventure™,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,16652,Hagrid's Magical Creatures Motorbike Adventure™ Single Rider,1,,0,stale,2026-12-16T00:46:35Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,5992,Harry Potter and the Forbidden Journey™,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,13113,Harry Potter and the Forbidden Journey™ Single Rider,1,0,0,open,2026-12-18T05:26:22Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,6015,Hogwarts Express™ - Hogsmeade™ Station,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,The Wizarding World of Harry Potter - Hogsmeade,13098,Ollivanders™ Experience in Hogsmeade™,1,,10,stale,2026-12-18T04:51:22Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Toon Lagoon,5989,Dudley Do-Right's Ripsaw Falls®,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,Toon Lagoon,5998,Popeye & Bluto's Bilge-Rat Barges®,0,,0,closed,2026-12-18T06:01:27Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,64,Islands of Adventure,,17607,The Amazing Adventures of Spider-Man® Single Rider,1,,0,stale,2026-12-13T06:16:26Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,Celestial Park,14688,Constellation Carousel,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,Celestial Park,14690,Stardust Racers,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,Dark Universe,14692,Curse of the Werewolf,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,Dark Universe,14698,Curse of the Werewolf Single Rider,1,,0,stale,2026-12-18T01:36:35Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,Dark Universe,14694,Monsters Unchained: The Frankenstein Experiment,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,Dark Universe,16644,Monsters Unchained: The Frankenstein Experiment Single Rider,1,,0,stale,2026-12-18T02:06:42Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,How to Train Your Dragon — Isle of Berk,14693,Dragon Racer's Rally,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,How to Train Your Dragon — Isle of Berk,14691,Fyre Drill,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,How to Train Your Dragon — Isle of Berk,14695,Hiccup's Wing Gliders,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,How to Train Your Dragon — Isle of Berk,14685,Meet Toothless and Friends,1,,45,stale,2026-12-18T02:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,SUPER NINTENDO WORLD,14682,Bowser Jr. Challenge,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,SUPER NINTENDO WORLD,14683,Mario Kart™: Bowser's Challenge,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,SUPER NINTENDO WORLD,14684,Mario Kart™: Bowser's Challenge Single Rider,1,,0,stale,2026-12-18T02:01:34Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,SUPER NINTENDO WORLD,14686,Mine-Cart Madness™,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,SUPER NINTENDO WORLD,14697,Mine-Cart Madness™ Single Rider,1,,0,stale,2026-12-18T01:46:35Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,SUPER NINTENDO WORLD,14689,Yoshi's Adventure™,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,The Wizarding World of Harry Potter — Ministry of Magic,14687,Harry Potter and the Battle at the Ministry™,0,,0,closed,2026-12-18T06:01:33Z
+2026-12-18T06:06:08Z,2026-12-18 01:06:08,334,Epic Universe,The Wizarding World of Harry Potter — Ministry of Magic,14696,Harry Potter and the Battle at the Ministry™ Single Rider,1,,0,stale,2026-12-18T01:41:33Z
